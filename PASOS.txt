@@ -1,0 +1,7 @@
+GAME SPACE - proyecto completo (sin necesidad de gradlew)
+
+1. Crea un repositorio nuevo en github.com.
+2. Sube TODO el contenido de esta carpeta (incluida .github).
+3. Pestana Actions > Build APK > Run workflow.
+4. Al terminar, baja "GameSpace-debug-apk" en Artifacts.
+5. Desinstala la version anterior antes de instalar.
